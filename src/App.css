@@ -1,9 +1,5 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-html,
-body,
-:root {
-  height: 100%;
+.herobanner-bg {
+    background-image: url('../src/images/Hero\ Banner\ Background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
 }
