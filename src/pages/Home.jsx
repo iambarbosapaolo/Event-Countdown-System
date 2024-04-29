@@ -12,12 +12,12 @@ const Home = () => {
     return ( 
         <div className="font-montserrat">
             <Navbar />
-            <HeroBanner />
+            {/* <HeroBanner />
             <CountdownSection targetDate={targetDate}/>
             <CarouselSection />
             <CollaborationSection />
             <BusinessSummitSection />
-            <TripleESection />
+            <TripleESection /> */}
         </div>
      );
 }
