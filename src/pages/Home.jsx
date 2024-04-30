@@ -5,6 +5,7 @@ import CarouselSection from "@/sections/CarouselSection";
 import CollaborationSection from "@/sections/CollaborationSection";
 import BusinessSummitSection from "@/sections/BusinessSummitSection";
 import TripleESection from "@/sections/TripleESection";
+import PlenarySpeakers from "@/sections/PlenarySpeakers";
 
 const Home = () => {
     const targetDate = '2024-07-25T00:00:00';
@@ -18,6 +19,7 @@ const Home = () => {
             <CollaborationSection />
             <BusinessSummitSection />
             <TripleESection />
+            <PlenarySpeakers />
         </div>
      );
 }
