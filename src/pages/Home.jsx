@@ -5,21 +5,31 @@ import CarouselSection from "@/sections/CarouselSection";
 import CollaborationSection from "@/sections/CollaborationSection";
 import BusinessSummitSection from "@/sections/BusinessSummitSection";
 import TripleESection from "@/sections/TripleESection";
+import CalendarOfEvents from "@/sections/CalendarOfEvents";
+import EventJuly24 from "@/sections/EventJuly24";
+import EventJuly25 from "@/sections/EventJuly25";
+import EventJuly27 from "@/sections/EventJuly27";
+import ContactSection from "@/sections/ContactSection";
 
 const Home = () => {
-    const targetDate = '2024-07-25T00:00:00';
+  const targetDate = "2024-07-25T00:00:00";
 
-    return ( 
-        <div className="font-montserrat">
-            <Navbar />
-            {/* <HeroBanner />
-            <CountdownSection targetDate={targetDate}/>
-            <CarouselSection />
-            <CollaborationSection />
-            <BusinessSummitSection />
-            <TripleESection /> */}
-        </div>
-     );
-}
- 
+  return (
+    <div className="font-montserrat">
+      <Navbar />
+      <HeroBanner />
+      <CountdownSection targetDate={targetDate} />
+      <CarouselSection />
+      <CollaborationSection />
+      <BusinessSummitSection />
+      <TripleESection />
+      <CalendarOfEvents />
+      <EventJuly24 />
+      <EventJuly25 />
+      <EventJuly27 />
+      <ContactSection />
+    </div>
+  );
+};
+
 export default Home;
