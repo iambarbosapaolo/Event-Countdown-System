@@ -21,13 +21,24 @@ const Home = () => {
 
     return (
         <div className="font-montserrat">
-            <Navbar />
-            <HeroBanner />
-            <CountdownSection targetDate={targetDate} />
-            <CarouselSection />
-            <CollaborationSection />
-            <BusinessSummitSection />
-            <TripleESection />
+            <section id="header">
+                <Navbar />
+                <HeroBanner />
+            </section>
+            <section id="countdown">
+                <CountdownSection targetDate={targetDate} />
+                <CarouselSection />
+            </section>
+            <section id="collaboration">
+                <CollaborationSection />
+            </section>
+            <section id="businessSummit">
+                <BusinessSummitSection />
+            </section>
+            <section id="tripleesection">
+                <TripleESection />
+            </section>
+
             <PlenarySpeakers />
             <BreakoutSetA />
             <BreakoutSetB />
@@ -38,7 +49,7 @@ const Home = () => {
             <EventJuly25 />
             <EventJuly27 />
             <ContactSection />
-            
+
         </div>
     );
 };

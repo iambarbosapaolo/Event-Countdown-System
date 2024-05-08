@@ -18,8 +18,10 @@ const Navbar = () => {
                                 <img src={logo} />
                             </div>
                             <div className="hidden md:block">
-                                <Button className="bg-gradient-to-r from-[#EE2B6C] via-[#F78A62] to-[#FCB148] rounded-full px-8 w-52 flex justify-between font-bold text-white" variant="outline">
-                                    <span >BUY TICKET</span> <span>→</span></Button>
+                                <a target="_blank" rel="noopener noreferrer" href="https://www.eventbrite.com/e/33rd-visayas-area-business-conference-tickets-881212539427">
+                                    <Button className="bg-gradient-to-r from-[#EE2B6C] via-[#F78A62] to-[#FCB148] rounded-full px-8 w-52 flex justify-between font-bold text-white" variant="outline">
+                                        <span >BUY TICKET</span> <span>→</span></Button>
+                                </a>
                             </div>
                         </div>
                     </div>
