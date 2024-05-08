@@ -1,7 +1,7 @@
 const CalendarOfEvents = () => {
   return (
     // pt-20 pb-20 bg-gradient-to-r from-[#2F439C] via-[#ED276D] to-[#FCB148] text-white text-center font-bold text-5xl
-    <div className="pt-11 pb-11  bg-gradient-to-r from-[#2F439C] via-[#ED276D] to-[#FCB148] text-white text-center font-bold ">
+    <div className="pt-11 pb-11 md:pt-15 md:pb-15 lg:pt-20 lg:pb-20  bg-gradient-to-r from-[#2F439C] via-[#ED276D] to-[#FCB148] text-white text-center font-bold ">
       {/* md:lg:text-5xl mt-4 font-montserrat font-semibold text-center */}
       <div className="text-[20px] md:text-[28px] lg:text-[40px] ">
         Calendar of Events

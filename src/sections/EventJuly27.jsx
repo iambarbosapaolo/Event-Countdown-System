@@ -1,6 +1,6 @@
 const EventJuly27 = () => {
   return (
-    <div className="lg:flex lg:flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700 justify-center ">
+    <div className="lg:flex lg:flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700 justify-center border">
       <div className="text-center lg:flex lg:justify-center lg:basis-5/12">
         <h3 className="text-[28px] lg:text-[50px] font-bold lg:text-[30px]font-bold text-[#7A7A7A]">
           July 27
