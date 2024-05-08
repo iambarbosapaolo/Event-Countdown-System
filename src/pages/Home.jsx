@@ -8,6 +8,7 @@ import TripleESection from "@/sections/TripleESection";
 import CalendarOfEvents from "@/sections/CalendarOfEvents";
 import EventJuly24 from "@/sections/EventJuly24";
 import EventJuly25 from "@/sections/EventJuly25";
+import EventJuly26 from "@/sections/EventJuly26";
 import EventJuly27 from "@/sections/EventJuly27";
 import ContactSection from "@/sections/ContactSection";
 
@@ -26,6 +27,7 @@ const Home = () => {
       <CalendarOfEvents />
       <EventJuly24 />
       <EventJuly25 />
+      <EventJuly26 />
       <EventJuly27 />
       <ContactSection />
     </div>

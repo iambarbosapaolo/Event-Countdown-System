@@ -1,28 +1,26 @@
 const EventJuly25 = () => {
   return (
-    <div className="flex flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700">
-      {/* <div className="flex flex-row gap-16 items-center"> */}
-
-      <div className="flex justify-center basis-5/12">
-        <h3 className="md:text-[55px] md:leading-[48.76px] font-bold text-[#7A7A7A] -ml-8">
-          July 26
+    <div className="lg:flex lg:flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700 justify-center border">
+      <div className="text-center lg:flex lg:justify-center lg:basis-5/12">
+        <h3 className="text-[28px] lg:text-[50px] font-bold lg:text-[30px]font-bold text-[#7A7A7A] ">
+          July 25
         </h3>
       </div>
-
-      <div className="flex flex-col gap-5 justify-center basis-7/12">
-        <h4 className="font-bold md:text-[45px] text-[#2D2D2D]">
-          2nd Day Plenary Session & Breakout Sessions
+      <div className="text-center lg:text-left  lg:basis-7/12 ">
+        <h4 className="font-bold text-[22px] lg:text-[40px]">
+          Iloilo Business Expo (ILOBEX)
         </h4>
-        <h4 className="text-black xl:text-[30px] xl:leading-[36.57px] font-normal">
-          9:00am
+        <h4 className="text-[18px] lg:text-[30px]">
+          10:00am
           <br />
           Iloilo Convention Center
         </h4>
-        <div className="flex flex-col gap-y-5 pt-6 justify-center">
-          <h4 className="font-bold md:text-[45px] text-[#2D2D2D]">
+        <div className="gap-5">
+          <br />
+          <h4 className="font-bold text-[22px] lg:text-[40px]">
             Opening Ceremonies
           </h4>
-          <h4 className="text-black xl:text-[30px] xl:leading-[36.57px] font-normal">
+          <h4 className="text-[18px] lg:text-[30px]">
             1:00pm
             <br />
             Iloilo Convention Center
@@ -33,6 +31,18 @@ const EventJuly25 = () => {
             Opening Plenary Session
             <br />
             Chamber Management Forum
+          </h4>
+        </div>
+        <div className="gap-5">
+          <br />
+          <h4 className="font-bold text-[22px] lg:text-[40px]">
+            One Visayas Welcome Night
+          </h4>
+          <h4 className="text-[18px] lg:text-[30px]">
+            6:00pm
+            <br />
+            Iloilo Convention Center
+            <br />
           </h4>
         </div>
       </div>
