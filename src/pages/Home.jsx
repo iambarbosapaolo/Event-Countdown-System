@@ -10,6 +10,7 @@ import EventJuly24 from "@/sections/EventJuly24";
 import EventJuly25 from "@/sections/EventJuly25";
 import EventJuly27 from "@/sections/EventJuly27";
 import ContactSection from "@/sections/ContactSection";
+import PlenarySpeakers from "@/sections/PlenarySpeakers";
 
 const Home = () => {
   const targetDate = "2024-07-25T00:00:00";
@@ -28,6 +29,7 @@ const Home = () => {
       <EventJuly25 />
       <EventJuly27 />
       <ContactSection />
+            <PlenarySpeakers />
     </div>
   );
 };
