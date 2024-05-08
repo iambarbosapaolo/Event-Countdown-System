@@ -9,17 +9,28 @@ import TripleESection from "@/sections/TripleESection";
 const Home = () => {
     const targetDate = '2024-07-25T00:00:00';
 
-    return ( 
+    return (
         <div className="font-montserrat">
-            <Navbar />
-            <HeroBanner />
-            <CountdownSection targetDate={targetDate}/>
-            <CarouselSection />
-            <CollaborationSection />
-            <BusinessSummitSection />
-            <TripleESection />
+            <section id="header">
+                <Navbar />
+                <HeroBanner />
+            </section>
+            <section id="countdown">
+                <CountdownSection targetDate={targetDate} />
+                <CarouselSection />
+            </section>
+            <section id="collaboration">
+                <CollaborationSection />
+            </section>
+            <section id="businessSummit">
+                <BusinessSummitSection />
+            </section>
+            <section id="tripleE">
+                <TripleESection />
+            </section>
+
         </div>
-     );
+    );
 }
- 
+
 export default Home;

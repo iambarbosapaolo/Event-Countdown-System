@@ -20,8 +20,12 @@ const HeroBanner = () => {
                     </div>
                 </div>
                 <div className="flex flex-row gap-8">
-                    <Button className="bg-gradient-to-r from-[#2F439C] to-[#ED276D] rounded-full md:px-8 md:h-[56.45px] md:w-[300px] font-bold text-white text-center md:text-[25px]" variant="outline" >Learn More</Button>
-                    <Button className="bg-gradient-to-r from-[#EE2B6C] via-[#F78A62] to-[#FCB148] rounded-full md:px-8 md:h-[56.45px] md:w-[300px] font-bold text-white text-center md:text-[25px]" variant="outline">Buy Ticket</Button>
+                    <a href="#collaboration">
+                        <Button className="bg-gradient-to-r from-[#2F439C] to-[#ED276D] rounded-full md:px-8 md:h-[56.45px] md:w-[300px] font-bold text-white text-center md:text-[25px]" variant="outline" >Learn More</Button>
+                    </a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.eventbrite.com/e/33rd-visayas-area-business-conference-tickets-881212539427">
+                        <Button className="bg-gradient-to-r from-[#EE2B6C] via-[#F78A62] to-[#FCB148] rounded-full md:px-8 md:h-[56.45px] md:w-[300px] font-bold text-white text-center md:text-[25px]" variant="outline">Buy Ticket</Button>
+                    </a>
                 </div>
             </div>
         </div>
