@@ -11,27 +11,48 @@ import EventJuly25 from "@/sections/EventJuly25";
 import EventJuly26 from "@/sections/EventJuly26";
 import EventJuly27 from "@/sections/EventJuly27";
 import ContactSection from "@/sections/ContactSection";
+import PlenarySpeakers from "@/sections/PlenarySpeakers";
+import BreakoutSetA from "@/sections/BreakoutSetA";
+import BreakoutSetB from "@/sections/BreakoutSetB";
+import Facilitators from "@/sections/Facilitators";
+import GallerySection from "@/sections/GallerySection";
 
 const Home = () => {
-  const targetDate = "2024-07-25T00:00:00";
+    const targetDate = "2024-07-25T00:00:00";
 
-  return (
-    <div className="font-montserrat">
-      <Navbar />
-      <HeroBanner />
-      <CountdownSection targetDate={targetDate} />
-      <CarouselSection />
-      <CollaborationSection />
-      <BusinessSummitSection />
-      <TripleESection />
-      <CalendarOfEvents />
-      <EventJuly24 />
-      <EventJuly25 />
-      <EventJuly26 />
-      <EventJuly27 />
-      <ContactSection />
-    </div>
-  );
+    return (
+        <div className="font-montserrat">
+            <section id="header">
+                <Navbar />
+                <HeroBanner />
+            </section>
+            <section id="countdown">
+                <CountdownSection targetDate={targetDate} />
+                <CarouselSection />
+            </section>
+            <section id="collaboration">
+                <CollaborationSection />
+            </section>
+            <section id="businessSummit">
+                <BusinessSummitSection />
+            </section>
+            <section id="tripleesection">
+                <TripleESection />
+            </section>
+
+            <PlenarySpeakers />
+            <BreakoutSetA />
+            <BreakoutSetB />
+            <Facilitators />
+            <GallerySection />
+            <CalendarOfEvents />
+            <EventJuly24 />
+            <EventJuly25 />
+            <EventJuly27 />
+            <ContactSection />
+
+        </div>
+    );
 };
 
 export default Home;
