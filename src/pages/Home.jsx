@@ -51,6 +51,7 @@ const Home = () => {
             <CalendarOfEvents />
             <EventJuly24 />
             <EventJuly25 />
+            <EventJuly26 />
             <EventJuly27 />
             <BroughtYouBySection/>
             <DontMissOut/>

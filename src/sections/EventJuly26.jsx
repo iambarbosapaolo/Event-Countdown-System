@@ -1,8 +1,8 @@
 const EventJuly26 = () => {
   return (
-    <div className="lg:flex lg:flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700 justify-center border">
+    <div className="group transition-all ease-in-out duration-300 hover:bg-gradient-to-r from-[#EE2B6C] to-[#FCB148] hover:text-white lg:flex lg:flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700 justify-center border">
       <div className="text-center lg:flex lg:justify-center lg:basis-5/12">
-        <h3 className="text-[28px] lg:text-[50px] font-bold lg:text-[30px]font-bold text-[#7A7A7A]">
+        <h3 className="text-[28px] lg:text-[50px] font-bold md:text-[30px] text-[#7A7A7A] group-hover:text-white duration-300">
           July 26
         </h3>
       </div>
