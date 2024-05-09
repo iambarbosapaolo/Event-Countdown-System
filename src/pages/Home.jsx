@@ -16,6 +16,9 @@ import BreakoutSetA from "@/sections/BreakoutSetA";
 import BreakoutSetB from "@/sections/BreakoutSetB";
 import Facilitators from "@/sections/Facilitators";
 import GallerySection from "@/sections/GallerySection";
+import BroughtYouBySection from "@/sections/BroughtYouBySection";
+import DontMissOut from "@/sections/DontMissOut";
+import Footer from "@/sections/Footer";
 
 const Home = () => {
     const targetDate = "2024-07-25T00:00:00";
@@ -49,8 +52,9 @@ const Home = () => {
             <EventJuly24 />
             <EventJuly25 />
             <EventJuly27 />
-            <ContactSection />
-
+            <BroughtYouBySection/>
+            <DontMissOut/>
+            <Footer/>
         </div>
     );
 };
