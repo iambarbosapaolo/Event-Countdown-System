@@ -1,16 +1,14 @@
 const EventJuly27 = () => {
   return (
-    <div className="flex flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700">
-      {/* <div className="flex flex-row gap-16 items-center"> */}
-
-      <div className="flex justify-center basis-5/12">
-        <h3 className="md:text-[55px] md:leading-[48.76px] font-bold text-[#7A7A7A] -ml-8">
+    <div className="lg:flex lg:flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700 justify-center border">
+      <div className="text-center lg:flex lg:justify-center lg:basis-5/12">
+        <h3 className="text-[28px] lg:text-[50px] font-bold lg:text-[30px]font-bold text-[#7A7A7A]">
           July 27
         </h3>
       </div>
 
-      <div className="flex flex-col gap-5 justify-center basis-7/12">
-        <h4 className="font-bold md:text-[45px] text-[#2D2D2D]">
+      <div className="text-center lg:text-left  lg:basis-7/12 ">
+        <h4 className="font-bold text-[22px] lg:text-[40px]">
           Post VABC Activities
         </h4>
       </div>

@@ -1,19 +1,19 @@
 const EventJuly24 = () => {
   return (
-    <div className="flex flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700">
+    <div className="lg:flex lg:flex-row  w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700 justify-center ">
       {/* <div className="flex flex-row gap-16 items-center"> */}
 
-      <div className="flex justify-center basis-5/12">
-        <h3 className="md:text-[55px] md:leading-[48.76px] font-bold text-[#7A7A7A] -ml-8">
+      <div className="text-center lg:flex lg:justify-center lg:basis-5/12">
+        <h3 className="text-[28px] lg:text-[50px] font-bold lg:text-[30px]font-bold text-[#7A7A7A]">
           July 24
         </h3>
       </div>
 
-      <div className="flex flex-col gap-5 justify-center basis-7/12">
-        <h4 className="font-bold md:text-[45px] text-[#2D2D2D]">
+      <div className="text-center lg:text-left  lg:basis-7/12">
+        <h4 className="font-bold text-[22px] lg:text-[40px]">
           PCCI VABC Golf Tournament
         </h4>
-        <h4 className="text-black xl:text-[30px] xl:leading-[36.57px] font-normal">
+        <h4 className="text-[18px] lg:text-[30px]">
           Iloilo Golf and Country Club, Inc.
           <br />
           Santa Barbara, Iloilo
