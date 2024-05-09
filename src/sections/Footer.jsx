@@ -14,11 +14,11 @@ const Footer = () => {
             src={FooterImg}
             alt="About us 2"
           />
-          <div className="flex px-8 flex-col sm:text-[24px] md:text-[24px] lg:text-[24px] leading-[1.3] lg:gap-40 lg:mx-16  min-[320px]:text-[20px] max-[600px]:text-[20px]">
+          <div className="font-semibold flex px-8 flex-col sm:text-[24px] md:text-[24px] lg:text-[24px] leading-[1.3] lg:gap-40 lg:mx-16  min-[320px]:text-[20px] max-[600px]:text-[20px]">
             vabciloilo@gmail.com
             <br /> admin@pcciiloilo.com
           </div>
-          <div className="flex px-8 flex-col sm:text-[24px] md:text-[24px] lg:text-[24px] leading-[1.3] gap-40 mx-16 min-[320px]:text-[20px] max-[600px]:text-[20px]">
+          <div className="font-semibold flex px-8 flex-col sm:text-[24px] md:text-[24px] lg:text-[24px] leading-[1.3] gap-40 mx-16 min-[320px]:text-[20px] max-[600px]:text-[20px]">
             0917 120 6925
             <br /> 0962 161 2388 
           </div>
