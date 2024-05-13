@@ -6,21 +6,19 @@ import img8 from "@/images/Gallery 8.png";
 import img9 from "@/images/Gallery 9.png";
 const GallerySection = () => {
   return (
-    //container  mx-auto px-5 py-2 lg:px-32 lg:pt-24
-    <div className="md:lg:flex md:lg:flex-row bg-[#E8E8E8] w-full pt-[50px] pb-[54px] md:py-5border border-solid bg-white-A700 justify-center">
-      {/* -m-1 flex flex-wrap md:-m-2 */}
-      <div className="mx-auto flex md:-m-2  flex-wrap ">
-        {/* flex flex-col flex-wrap */}
+    <div className="md:flex lg:flex flex-wrap md:flex-row lg:flex-row bg-[#E8E8E8] w-full lg:w-full md:w-full pt-[50px] pb-[54px]  border border-solid bg-white-A700 p-7 md:p-0 ">
+      <div className="md:mx-auto lg:mx-auto md:flex lg:flex">
         <div className="">
-          <div className="w-[480px] h-[540px] p-1 md:p-1">
+          {/* md:w-[246px] */}
+          <div className="h-[382px] pb-2 md:pt-4 md:h-[278px]  lg:w-[480px] lg:h-[540px] ">
             <img
               alt="gallery"
               className="block h-full w-full rounded-lg object-cover object-center"
               src={img4}
             />
           </div>
-
-          <div className="w-[480px] h-[270px] p-1 md:p-1">
+          {/* md:w-[246px]  */}
+          <div className="h-[192px] pb-2  md:h-[138px] lg:w-[480px] lg:h-[270px] ">
             <img
               alt="gallery"
               className="block h-full w-full rounded-lg object-cover object-center"
@@ -28,17 +26,17 @@ const GallerySection = () => {
             />
           </div>
         </div>
-        {/*flex flex-row  flex-wrap  */}
+
         <div className="">
-          <div className="flex w-[960px] h-[270px] p-1 md:p-1">
+          <div className="h-[120px] pb-2 md:pt-4  md:flex lg:flex md:h-[138px]  lg:h-[270px] lg:w-[960px]">
             <img
               alt="gallery"
-              class="block h-full w-full rounded-lg object-cover object-center"
+              class="block h-full w-full rounded-lg object-cover object-center "
               src={img2}
             />
           </div>
-          <div className="flex">
-            <div className="w-[480px] h-[540px] p-1 md:p-1">
+          <div className="md:flex lg:flex pb-2">
+            <div className="h-[382px] pb-2  md:h-[278px]  lg:w-[480px] lg:h-[540px]">
               <img
                 alt="gallery"
                 class="block h-full w-full rounded-lg object-cover object-center"
@@ -46,14 +44,14 @@ const GallerySection = () => {
               />
             </div>
             <div className="">
-              <div className="w-[480px] h-[270px] p-1 md:p-1">
+              <div className="h-[191px] pb-2  md:h-[140px]  lg:w-[480px] lg:h-[270px] ">
                 <img
                   alt="gallery"
                   className="block h-full w-full rounded-lg object-cover object-center"
                   src={img8}
                 />
               </div>
-              <div className="w-[480px] h-[270px] p-1 md:p-1">
+              <div className="h-[191px] pb-2 md:h-[140px] pb-2 lg:w-[480px] lg:h-[270px] ">
                 <img
                   alt="gallery"
                   className="block h-full w-full rounded-lg object-cover object-center"
