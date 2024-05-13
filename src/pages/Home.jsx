@@ -42,20 +42,24 @@ const Home = () => {
             <section id="tripleesection">
                 <TripleESection />
             </section>
+            <section id="speakers">
+                <PlenarySpeakers />
+                <BreakoutSetA />
+                <BreakoutSetB />
+                <Facilitators />
+            </section>
+            <section id="gallerysection">
+                <GallerySection />
+            </section>
 
-            <PlenarySpeakers />
-            <BreakoutSetA />
-            <BreakoutSetB />
-            <Facilitators />
-            <GallerySection />
             <CalendarOfEvents />
             <EventJuly24 />
             <EventJuly25 />
             <EventJuly26 />
             <EventJuly27 />
-            <BroughtYouBySection/>
-            <DontMissOut/>
-            <Footer/>
+            <BroughtYouBySection />
+            <DontMissOut />
+            <Footer />
         </div>
     );
 };

@@ -4,16 +4,13 @@ import Marth from "@/images/PlenarySpeakers/Marth Sazon.png";
 
 import ReusableCard from "@/components/speakers/ReusableCard";
 
-
-
-
 const PlenarySpeakers = () => {
     return (
 
-        <div className="h-screen relative bg-[#E8E8E8] items-center justify-center xl:py-15 lg:py-14">
-            <div className="xl:container">
-                <h1 className="font-bold text-[60px] leading-[72.86px] md:text-[60px] sm:leading-[100px] mb-5 drop-shadow-[0_10px_5px_rgba(0,0,0,0.25)]"><span className="bg-gradient-to-r from-[#2F439C] to-[#ED276D] inline-block text-transparent bg-clip-text">Plenary</span> Speakers</h1>
-                <div className="flex flex-row justify-between overflow-visible">
+        <div className="lg:h-screen relative bg-[#E8E8E8] xl:py-12 py-8 laptop-speakers-padding">
+            <div className="lg:container xl:!container h-full laptop-container flex flex-col justify-center">
+                <h1 className="font-bold lg:text-[60px] lg:leading-[72.86px] text-[28px] text-center sm:text-left leading-[34.13px] sm:ml-6 mb-5 drop-shadow-[0_10px_5px_rgba(0,0,0,0.25)]"><span className="bg-gradient-to-r from-[#2F439C] to-[#ED276D] inline-block text-transparent bg-clip-text">Plenary</span> Speakers</h1>
+                <div className="flex flex-col sm:grid sm:grid-cols-2 sm:grid-rows-2 gap-6 sm:gap-8 items-center sm:justify-items-center sm:grid-flow-row lg:flex lg:flex-row  lg:justify-center xl:justify-between overflow-visible">
                     <ReusableCard
                         img={<img src={Jose} alt="Jose Rene Almendras" />}
                         field="EMPOWERING BUSINESS"

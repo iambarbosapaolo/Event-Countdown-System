@@ -8,3 +8,100 @@
     background-repeat: no-repeat;
     background-size: cover;
 }
+
+@media (max-height: 768px) and (min-width: 1280px) {
+
+    .laptop-container {
+        width: 100%;
+        padding-left: 6rem !important;
+        padding-right: 6rem !important;
+    }
+
+    
+
+}
+
+/* @media (min-width: 1024px) and (max-width: 1071px) {
+    .laptop-container {
+        width: 100%;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+} */
+
+/* @media (min-width: 1072px) and (max-width: 1279px) {
+
+    .laptop-container {
+        width: 100%;
+        padding-left: 2rem !important;
+        padding-right: 2rem !important;
+    }
+} */
+
+@media (max-height: 864px ) and (min-width: 1280px) {
+
+    .laptop-speakers-padding {
+        /* display: flex !important; */
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+    }
+
+    .laptop-facilitators-padding {
+        padding-top: 1rem !important;
+        padding-bottom: 0 !important;
+    }
+
+    .breakout-set-a {
+        font-size: 18px !important;
+    }
+
+    .card-size {
+        width: 309.38px !important;
+        height: 550px !important;
+    }
+
+    .card-title {
+        padding: 0 1rem !important;
+        gap: 0.5rem !important;
+    }
+
+    .card-name {
+        margin-top: 0 !important;
+    }
+
+    .card-desc {
+        padding: 1rem 1rem 0 !important; 
+    }
+
+
+
+    .header-for-card-facilitator-left {
+        width: 281.25px !important;
+    }
+
+    .header-for-card-facilitator-right {
+        height: 65px !important;
+    }
+
+    .header-for-card-facilitator-text-left {
+        font-size: 16px !important;
+        line-height: 20px !important;
+        height: 65px !important;
+    }
+
+    .header-for-card-facilitator-text-right {
+        font-size: 20px !important;
+        line-height: 25px !important;
+        height: 65px !important;
+    }
+
+    .card-facilitator {
+        width: 281.25px !important;
+        height: 500px !important;
+    }
+
+    .card-facilitator-right {
+        justify-content: center !important;
+        gap: 5rem !important;
+    }
+}

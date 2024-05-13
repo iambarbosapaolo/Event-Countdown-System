@@ -11,28 +11,28 @@ const CarouselSection = () => {
             items: 3
         },
         desktop: {
-            breakpoint: { max: 1279, min: 1024 },
+            breakpoint: { max: 1279, min: 640 },
             items: 3
         },
-        tablet: {
-            breakpoint: { max: 1024, min: 768 },
-            items: 2
-        },
+        // tablet: {
+        //     breakpoint: { max: 1024, min: 768 },
+        //     items: 2
+        // },
         mobile: {
-            breakpoint: { max: 767, min: 640 },
+            breakpoint: { max: 640, min: 375 },
             items: 1
         }
     };
 
     return (
-        <div className="pt-[80px] pb-[60px] bg-[#E8E8E8]">
+        <div className="pt-[18px] sm:pt-[24px] sm:pb-[0px] lg:pt-[80px] lg:pb-[60px] bg-[#E8E8E8]">
             <Carousel
                 responsive={responsive}
                 swipeable={true}
                 draggable={false}
                 infinite={true}
                 autoPlay={true}
-                removeArrowOnDeviceType={["tablet", "mobile"]}
+                removeArrowOnDeviceType={["mobile"]}
                 itemClass="carousel-item-padding-40-px"
             >
                 <img src={img1} alt="image1" />
