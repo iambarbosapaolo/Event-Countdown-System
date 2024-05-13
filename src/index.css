@@ -6,6 +6,7 @@ html,
 body,
 :root {
   scroll-behavior: smooth;
+  overflow-x: hidden !important;
 }
 
 @layer base {
@@ -80,6 +81,5 @@ body,
   body {
     @apply bg-background text-foreground;
     @apply font-montserrat;
-    @apply overflow-x-hidden;
   }
 }
