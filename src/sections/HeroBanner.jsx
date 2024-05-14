@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 
 const HeroBanner = () => {
     return (
-        <div className="herobanner-bg w-screen h-screen flex items-center justify-center ">
+        <div className="herobanner-bg w-screen min-h-[835px] flex items-center justify-center ">
             <div className="flex flex-col items-center gap-4 lg:gap-6 xl:gap-8 lg:mx-5">
                 <div className="text-center drop-shadow-[0_10px_5px_rgba(0,0,0,0.35)]">
                     <h1 className="font-bold text-[28px] leading-[34.13px] sm:text-[40px] sm:leading-[48.76px] lg:text-[70px] lg:leading-[85px] xl:text-[85px] xl:leading-[95px] 2xl:text-[90px] 2xl:leading-[100px] bg-gradient-to-r from-[#2F439C] to-[#ED276D] inline-block text-transparent bg-clip-text ">33rd Visayas Area</h1>

@@ -3,7 +3,7 @@ import TripleE from "@/images/Brough you by 1.png";
 
 const BroughtYouBySection = () => {
   return (
-    <div className="broughtyouby-bg w-screen h-screen flex items-center justify-center ">
+    <div className="broughtyouby-bg w-screen min-h-[835px] flex items-center justify-center ">
     <div className="flex flex-col items-center gap-5 lg:gap-8 mx-5">
         <div className="text-center">
             <h3 className="sm:mb-4 font-bold text-[20px] leading-[70px] md:text-[30px] md:leading-[48.76px] lg:text-[40px] lg:leading-[70px] bg-gradient-to-r from-[#2F439C] to-[#ED276D] inline-block text-transparent bg-clip-text">Brought you by</h3>

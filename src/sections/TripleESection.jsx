@@ -3,7 +3,7 @@ import TripleE from "@/images/About us 2.png";
 
 const TripleESection = () => {
     return (
-        <div className="sm:h-screen relative bg-white flex flex-col sm:flex-row items-center sm:justify-between md:justify-center md:gap-16 lg:gap-14 xl:gap-60 xl:p-32 lg:p-16 md:p-10 p-6">
+        <div className="sm:h-[463px] lg:h-[713px] relative bg-white flex flex-col sm:flex-row items-center sm:justify-between md:justify-center md:gap-16 lg:gap-14 xl:gap-60 xl:p-32 lg:p-16 md:p-10 p-6">
             <div>
                 <img className="h-auto w-[270px] sm:h-auto sm:w-[231px] lg:auto lg:w-[324px] xl:h-auto xl:-w-[432px] max-h-[751.52px] max-w-[432px]" src={TripleE} alt="About us 2" />
             </div>

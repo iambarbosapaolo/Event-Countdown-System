@@ -11,7 +11,7 @@ import Jordan from "@/images/Facilitators/JORDAN TOLEDO.png";
 
 const Facilitators = () => {
     return (
-        <div className="lg:h-screen relative items-center justify-center xl:py-16 py-8 laptop-facilitators-padding">
+        <div className="lg:h-[954px] relative items-center justify-center xl:py-16 py-8 laptop-facilitators-padding">
             <div className="xl:container flex flex-col justify-center items-center">
                 <h1 className="bg-gradient-to-r from-[#2F439C] to-[#ED276D] inline-block text-transparent bg-clip-text text-[28px] leading-[34.13px] lg:text-[60px] lg:leading-[100px] font-bold mb-5 drop-shadow-[0_10px_5px_rgba(0,0,0,0.25)]">Facilitators</h1>
                 <div className="flex flex-col w-full lg:justify-center lg:flex-row gap-10 sm:gap-14 lg:gap-10 xl:gap-20">
