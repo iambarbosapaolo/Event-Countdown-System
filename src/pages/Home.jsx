@@ -51,12 +51,14 @@ const Home = () => {
             <section id="gallerysection">
                 <GallerySection />
             </section>
-
             <CalendarOfEvents />
-            <EventJuly24 />
-            <EventJuly25 />
-            <EventJuly26 />
-            <EventJuly27 />
+            <section id="events">
+                <EventJuly24 />
+                <EventJuly25 />
+                <EventJuly26 />
+                <EventJuly27 />
+            </section>
+
             <BroughtYouBySection />
             <DontMissOut />
             <Footer />

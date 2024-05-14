@@ -31,7 +31,7 @@ const GallerySection = () => {
           <div className="h-[120px] pb-2 md:pt-4  md:flex lg:flex md:h-[138px]  lg:h-[270px] lg:w-[960px]">
             <img
               alt="gallery"
-              class="block h-full w-full rounded-lg object-cover object-center "
+              className="block h-full w-full rounded-lg object-cover object-center "
               src={img2}
             />
           </div>
@@ -39,7 +39,7 @@ const GallerySection = () => {
             <div className="h-[382px] pb-2  md:h-[278px]  lg:w-[480px] lg:h-[540px]">
               <img
                 alt="gallery"
-                class="block h-full w-full rounded-lg object-cover object-center"
+                className="block h-full w-full rounded-lg object-cover object-center"
                 src={img6}
               />
             </div>
@@ -51,7 +51,7 @@ const GallerySection = () => {
                   src={img8}
                 />
               </div>
-              <div className="h-[191px] pb-2 md:h-[140px] pb-2 lg:w-[480px] lg:h-[270px] ">
+              <div className="h-[191px] pb-2 md:h-[140px] lg:w-[480px] lg:h-[270px] ">
                 <img
                   alt="gallery"
                   className="block h-full w-full rounded-lg object-cover object-center"
