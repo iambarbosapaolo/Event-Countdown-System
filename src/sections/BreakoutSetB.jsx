@@ -5,7 +5,7 @@ import ReusableCard from "@/components/speakers/ReusableCard";
 
 const BreakoutSetB = () => {
     return ( 
-        <div className="sm:h-screen relative sm:flex bg-[#E8E8E8] items-center justify-center xl:py-12 py-8 laptop-speakers-padding">
+        <div className="sm:h-[749px] lg:h-[888px] relative sm:flex bg-[#E8E8E8] items-center justify-center xl:py-12 py-8 laptop-speakers-padding">
             <h1 className="hidden lg:block absolute text-[300px] leading-[100px] font-bold text-[#E1E1E1] top-[80px] right-[-64px] cursor-default select-none">Set B</h1>
             <div className="xl:container laptop-container">
                 <div className="flex flex-col items-center">

@@ -2,7 +2,7 @@ import About from "@/images/About us 1.png";
 
 const CollaborationSection = () => {
     return (
-        <div className="sm:h-[278px] lg:h-screen relative bg-white sm:flex sm:flex-row sm:items-center sm:justify-between lg:gap:20 py-6 sm:py-4 sm:pl-4 md:py-4 md:pl-16 xl:py-28 xl:pl-28 2xl:py-32 2xl:pl-32 lg:py-16 lg:pl-10">
+        <div className="sm:h-[278px] lg:h-[651px] relative bg-white sm:flex sm:flex-row sm:items-center sm:justify-between lg:gap:20 py-6 sm:py-4 sm:pl-4 md:py-4 md:pl-16 xl:py-28 xl:pl-28 2xl:py-32 2xl:pl-32 lg:py-16 lg:pl-10">
             <div className="block sm:hidden">
                 <div className="flex flex-col gap-5 items-center">
                     <div className="w-full flex justify-center">

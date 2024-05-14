@@ -10,7 +10,7 @@ const Navbar = () => {
     return (
         <>
             <div className="w-full bg-transparent z-10 shadom-sm absolute">
-                <div className="py-4 border-b-[1px]">
+                <div className="py-4">
                     <div className="max-w-[2520px] mx-auto xl:px-20 md:px-10">
                         <div className="relative flex flex-row items-center justify-between gap-3 md:gap-0 mx-4 md:mx-0">
                             <DrawerLeft />
