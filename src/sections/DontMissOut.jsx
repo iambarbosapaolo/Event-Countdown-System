@@ -1,6 +1,9 @@
 import DontMissOutImage from "@/images/DontMissOut.jpg";
 
 const DontMissOut = () => {
+  const redirectToTicket = () => {
+    window.location.href = "https://www.eventbrite.com/e/33rd-visayas-area-business-conference-tickets-881212539427";
+  };
   return (
     <div className="pt-[30px] pb-[10px] bg-[#E8E8E8] w-screen">
       <div 
@@ -12,7 +15,7 @@ const DontMissOut = () => {
           Register now to secure your spot.
           <br /> Get your tickets today at Eventbrite!
         </div>
-        <button className="bg-white text-[#EE2E6B] font-bold px-4 rounded-full h-11 w-56 flex items-center justify-center">Buy Ticket</button>
+        <button className="bg-white text-[#EE2E6B] font-bold px-4 rounded-full h-11 w-56 flex items-center justify-center" onClick={redirectToTicket}>Buy Ticket</button>
       </div>
     </div>
   );
