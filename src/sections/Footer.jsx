@@ -11,9 +11,9 @@ const Footer = () => {
       <div className="">
         <div className="flex lg:flex-row sm:flex-row  sm:h-[150px] sm:item-center md:flex-row min-[320px]:flex-col max-[600px]:flex-col min-[320px]:h-[472px] max-[600px]:h-[472px] lg:h-[248px] min-[320px]:flex-wrap max-[600px]:flex-wrap  h-auto justify-center items-center mx-auto">
           <img
-            className="2xl:h-[150.52px] 2xl:w-[509.52px] 2xl:gap-32 min-[320px]:w-[290.52px] max-[600px]:w-[290.52px] min-[320px]:mt-8 max-[600px]:mt-8 2xl:mt-0 sm:mt-0 sm:w-[230px]
-            xl:h-[130.52px] xl:w-[409.52px]
-            min-[1024px]:w-[229.52px] max-[1024px]:w-[209.52px] min-[1024px]:h-[79.52px] max-[1024px]:h-[79.52px] min-[1024px]:gap-4 max-[1024px]:gap-4 min-[1024px]:mx-0 max-[1024px]:mx-0"
+            className="2xl:h-[auto] 2xl:w-[509.52px] 2xl:gap-32 min-[320px]:w-[290.52px] max-[600px]:w-[290.52px] min-[320px]:mt-8 max-[600px]:mt-8 2xl:mt-0 sm:mt-0 sm:w-[230px]
+            xl:h-[auto] xl:w-[409.52px]
+            min-[1024px]:w-[229.52px] max-[1024px]:w-[209.52px] min-[1024px]:h-[auto] max-[1024px]:h-[auto] min-[1024px]:gap-4 max-[1024px]:gap-4 min-[1024px]:mx-0 max-[1024px]:mx-0"
             src={FooterImg}
             alt="About us 2"
           />
@@ -27,7 +27,7 @@ const Footer = () => {
             0917 120 6925
             <br /> 0962 161 2388 
           </div>
-          <div className="flex lg:px-8 sm:px-0 flex-row  lg:gap-4 sm:gap-0 lg:mx-16 sm:mx-0 min-[320px]:mb-10
+          <div className="flex lg:px-8 sm:px-0 flex-row  lg:gap-4 sm:gap-0 sm:mx-0 min-[320px]:mb-10
           min-[1024px]:mx-2 max-[1426px]:mx-2">
             <button
               className="flex items-center justify-center lg:w-[58px] lg:h-[58px] sm:h-[40px] sm:w-[40px] min-[320px]:w-[75px] max-[600px]:w-[75px] sm:mt-9 min-[320px]:h-[75px] max-[600px]:h-[75px] bg-gradient-to-r from-[#31439C] to-[#BB2D7B] rounded-full"
@@ -41,7 +41,7 @@ const Footer = () => {
       <div className="flex sm:mt-[12] xl:flex-row min-[320px]:flex-col max-[600px]:flex-col justify-between px-20 items-center w-full xl:h-[97px]  
       bg-gradient-to-r from-[#EE2B6C] via-[#ED276D] to-[#FCB148] text-white text-center  xl:text-[20px] sm:text-[14px] leading-[34.86px] xl:py-0 min-[320px]:py-6 max-[600px]:py-6 sm:flex-row min-[320px]:text-center max-[600px]:text-center 
       min-[1024px]:text-start max-[1526px]:text-start">
-        <div className="lg:max-w-[1241px] lg:mb-0 min-[320px]:mb-2 max-[600px]:mb-2">Powered by GECO Philippines Inc. and PCCI - Iloilo Chapter</div> 
+        <div className="lg:max-w-[1241px] lg:mb-0 min-[320px]:mb-2 max-[600px]:mb-2">Powered by <a className="hover:text-[#2F439C] transition-all ease-in-out duration-300" target="_blank" rel="noopener noreferrer" href="https://www.eventbrite.com/e/33rd-visayas-area-business-conference-tickets-881212539427">GECO Philippines Inc.</a> and PCCI - Iloilo Chapter</div> 
         <div className="lg:max-w-[1241px]">Designed with ❤️ Mulave Studios </div>
       </div>
     </div>
