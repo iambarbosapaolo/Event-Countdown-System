@@ -35,9 +35,9 @@ const DrawerLeft = () => {
                     <div className="flex flex-col p-4 gap-20">
                         <ul className="flex flex-col items-center justify-center text-[50px] leading-[60.95px] text-[#303030] font-bold gap-3">
                             <li className='text-[#2F439C]'>33rd VABC</li>
-                            <a onClick={(e) => handleLinkClick(e, 'speakers')}><DrawerClose><li className='cursor-pointer transition-all ease-in-out duration-200 hover:text-[#2F439C]'>Speakers</li></DrawerClose></a> 
-                            <a onClick={(e) => handleLinkClick(e, 'events')}><DrawerClose><li className='cursor-pointer transition-all ease-in-out duration-200 hover:text-[#2F439C]'>Schedules</li></DrawerClose></a>
-                            <a onClick={(e) => handleLinkClick(e, 'tripleesection')}><DrawerClose><li className='cursor-pointer transition-all ease-in-out duration-200 hover:text-[#2F439C]'>PCCI</li></DrawerClose></a>
+                            <a onClick={(e) => handleLinkClick(e, 'speakers')}><DrawerClose><li className='cursor-pointer transition-all ease-in-out duration-300 hover:text-[#2F439C]'>Speakers</li></DrawerClose></a> 
+                            <a onClick={(e) => handleLinkClick(e, 'events')}><DrawerClose><li className='cursor-pointer transition-all ease-in-out duration-300 hover:text-[#2F439C]'>Schedules</li></DrawerClose></a>
+                            <a onClick={(e) => handleLinkClick(e, 'tripleesection')}><DrawerClose><li className='cursor-pointer transition-all ease-in-out duration-300 hover:text-[#2F439C]'>PCCI</li></DrawerClose></a>
                             <a target="_blank" rel="noopener noreferrer" href="https://www.eventbrite.com/e/33rd-visayas-area-business-conference-tickets-881212539427"><li className='cursor-pointer transition-all ease-in-out duration-200 hover:text-[#2F439C]'>Buy Ticket</li></a>
                         </ul>
                         <div className='flex flex-row justify-center gap-6'>
