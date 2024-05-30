@@ -8,12 +8,14 @@ import TripleESection from "@/sections/TripleESection";
 import BroughtYouBySection from "@/sections/BroughtYouBySection";
 import DontMissOut from "@/sections/DontMissOut";
 import Footer from "@/sections/Footer";
+import OutstandingChamber from "../sections/OutstandingChamber";
+import HostedAndPowered from "../sections/HostedAndPowered";
 
 const Home = () => {
     const targetDate = '2024-07-25T00:00:00';
 
     return ( 
-        <div className="font-montserrat">
+        <div className="font-montserrat bg-gray-200">
             <Navbar />
             <HeroBanner />
             <CountdownSection targetDate={targetDate}/>
@@ -22,6 +24,8 @@ const Home = () => {
             <BusinessSummitSection />
             <TripleESection />
             <BroughtYouBySection/>
+            <HostedAndPowered/>
+            <OutstandingChamber/>
             <DontMissOut/>
             <Footer/>
         </div>

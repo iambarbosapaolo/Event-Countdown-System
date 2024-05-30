@@ -7,7 +7,7 @@ const DontMissOut = () => {
   return (
     <div className="pt-[30px] pb-[10px] bg-[#E8E8E8] w-screen">
       <div 
-        className="flex justify-center items-start flex-col w-full lg:h-[532px] min-[320px]:h-[310px] max-[600px]:h-[310px] text-white text-start font-bold leading-[54.86px] px-24"
+        className="flex justify-center items-start flex-col w-full lg:h-[532px] min-[320px]:h-[310px] max-[600px]:h-[310px] text-white text-start font-bold leading-[54.86px] px-24 "
         style={{ backgroundImage: `url(${DontMissOutImage})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
       >
         <div className="max-w-[1241px] min-[320px]:text-center max-[600px]:text-center sm:text-start mb-2 min-[320px]:text-[24px] max-[600px]:text-[40px] text-center md:text-[32px] lg:text-[70px]">Don't miss out.</div>
