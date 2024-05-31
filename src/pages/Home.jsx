@@ -21,6 +21,7 @@ import DontMissOut from "@/sections/DontMissOut";
 import Footer from "@/sections/Footer";
 import OutstandingChamber from "../sections/OutstandingChamber";
 import HostedAndPowered from "../sections/HostedAndPowered";
+import FiresideChatModerator from "@/sections/FiresideChatModerator";
 
 const Home = () => {
     const targetDate = "2024-07-25T00:00:00";
@@ -46,9 +47,10 @@ const Home = () => {
             </section>
             <section id="speakers">
                 <PlenarySpeakers />
+                <FiresideChatModerator />
                 <BreakoutSetA />
                 <BreakoutSetB />
-                <Facilitators />
+                {/* <Facilitators /> */}
             </section>
             <section id="gallerysection">
                 <GallerySection />

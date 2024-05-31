@@ -22,9 +22,9 @@ const EventJuly24 = () => {
                     Oldest golf course in SE Asia
                 </h4>
                 <div className="mt-5 lg:block lg:mt-5 ">
-                    <a target="_blank" rel="noopener noreferrer" href="">
+                    <a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/forms/d/e/1FAIpQLScwnJwF1E3IPpgfVtJMs75SM2zgBGk7WzzDGfI4r_8oJQn1Iw/viewform">
 
-                        <Button className="lg:bg-white text-[#EE2E6B] border-black h-[56.45px] w-[337.6px] lg:w-full lg:max-w-[300px] justify-center lg:mt-3 lg:mb-3  border border-solid rounded-full font-bold text-[20px] " variant="outline" >
+                        <Button className="lg:bg-white text-[#EE2E6B] hover:border-none border-black h-[56.45px] w-[337.6px] lg:w-full lg:max-w-[300px] justify-center lg:mt-3 lg:mb-3  border border-solid rounded-full font-bold text-[20px] " variant="outline" >
                             <span >REGISTER NOW</span> </Button>
 
                     </a>

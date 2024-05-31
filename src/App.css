@@ -9,6 +9,13 @@
     background-size: cover;
 }
 
+@media (min-width: 1330px) {
+    .fireside-chat-container {
+        padding-left: 3rem !important;
+        padding-right: 3rem !important;
+    }
+}
+
 @media (max-height: 768px) and (min-width: 1280px) {
 
     .laptop-container {
@@ -40,11 +47,11 @@
 
 @media (max-height: 864px ) and (min-width: 1280px) {
 
-    .laptop-speakers-padding {
-        /* display: flex !important; */
+    /* .laptop-speakers-padding {
+        display: flex !important;
         padding-top: 1rem !important;
         padding-bottom: 1rem !important;
-    }
+    } */
 
     .laptop-facilitators-padding {
         padding-top: 1rem !important;

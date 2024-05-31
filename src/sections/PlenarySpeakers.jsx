@@ -1,6 +1,7 @@
 import Jose from "@/images/PlenarySpeakers/Jose Rene Almendras.png";
 import Karen from "@/images/PlenarySpeakers/Karen Batungbacal.png";
 import Marth from "@/images/PlenarySpeakers/Marth Sazon.png";
+import LogoBlue from "@/images/PlenarySpeakers/LOGO BLUE.png"
 
 import ReusableCard from "@/components/speakers/ReusableCard";
 
@@ -17,8 +18,10 @@ const PlenarySpeakers = () => {
                         name="JOSE RENE ALMENDRAS"
                         info={
                             <>
-                                <p >President and CEO of AC Logistics Holding Corporation and Public Affairs Group Head of Ayala Corporation (AC).</p><br />
-                                <p >President, Management Association of the Philippines (MAP) for 2024 (76th President)</p>
+                                <li>2024 President of the Management Association of the Philippines (MAP)</li>
+                                <li>Former Energy Secretary</li>
+                                <li>Former Cabinet Secretary</li>
+                                <li>Former Foreign Affairs Secretary</li>
                             </>
                         }
                     />
@@ -28,23 +31,21 @@ const PlenarySpeakers = () => {
                         name="KAREN BATUNGBACAL"
                         info={
                             <>
-                                <p >She is hailed a Mother of BPO Industry in the Philippines</p><br />
-                                <p >Partner of CEO Advisor Inc</p>
-                                <p>Secretary and Governor, Management Association of the Philippines</p>
-                                <p>Past Chairman of GICC</p>
-                                <p>Co-Founder, IBPAP</p>
+                                <li>Hailed as the Mother of BPO Industry in the Philippines</li>
+                                <li>Partner of CEO Advisor Inc</li>
+                                <li>Secretary and Governor, Management Association of the Philippines</li>
+                                <li>Past Chairman of GICC</li>
+                                <li>Co-Founder, IBPAP</li>
                             </>
                         }
                     />
                     <ReusableCard
-                        img={<img src={Marth} alt="Marth Sazon" />}
+                        img={<img src={LogoBlue} alt="TBA" />}
                         field="EMBRACING INNOVATION"
-                        name="MARTH SAZON"
+                        name="TO BE ANNOUNCED SOON"
                         info={
                             <>
-                                <p >President and CEO of Gcash (Mynt Globe Fintech Innovation)</p><br />
-                                <p >She was recently named as one of Asia’s Most Influential by Tatler Asia.</p>
-
+                               
                             </>
                         }
                     />
