@@ -15,6 +15,9 @@ const EventJuly25 = () => {
         <h4 className="font-bold text-[22px] lg:text-[40px]">
           Iloilo Business Expo (ILOBEX)
         </h4>
+        <h4 className="italic  text-[18px] lg:text-[30px]">
+          Featuring brand activations, Taste Iloilo, and Iloilo Coffee Festival
+        </h4>
         <h4 className="text-[18px] lg:text-[30px]">
           10:00am
           <br />
@@ -35,13 +38,13 @@ const EventJuly25 = () => {
             <br />
             Opening Plenary Session
             <br />
-            Chamber Management Forum
+            Chamber Development Workshop 
           </h4>
         </div>
         <div className="gap-5">
           <br />
           <h4 className="font-bold text-[22px] lg:text-[40px]">
-            One Visayas Welcome Night
+            One Visayas Night
           </h4>
           <h4 className="text-[18px] lg:text-[30px]">
             6:00pm
@@ -53,18 +56,28 @@ const EventJuly25 = () => {
       </div>
       <div className="hidden  lg:text-center lg:flex lg:justify-between lg:basis-4/12 lg:flex-col lg:mx-auto">
         <div>
-        <img src={Event25a} alt="Event" className="lg:w-full lg:max-w-[200px] lg:mx-auto lg:mt-4 lg:block lg:h-full lg:rounded-lg lg:object-cover lg:object-center" />
+          <img
+            src={Event25a}
+            alt="Event"
+            className="lg:w-full lg:max-w-[200px] lg:mx-auto lg:mt-4 lg:block lg:h-full lg:rounded-lg lg:object-cover lg:object-center"
+          />
         </div>
         <div>
-        <img src={Event25b} alt="Event" className="lg:w-full lg:max-w-[200px] lg:mx-auto lg:mt-4 lg:block lg:h-full lg:rounded-lg lg:object-cover lg:object-center" />
+          <img
+            src={Event25b}
+            alt="Event"
+            className="lg:w-full lg:max-w-[200px] lg:mx-auto lg:mt-4 lg:block lg:h-full lg:rounded-lg lg:object-cover lg:object-center"
+          />
         </div>
         <div>
-        <img src={Event25c} alt="Event" className="lg:w-full lg:max-w-[200px] lg:mx-auto lg:mt-4 lg:block lg:h-full lg:rounded-lg lg:object-cover lg:object-center" />
+          <img
+            src={Event25c}
+            alt="Event"
+            className="lg:w-full lg:max-w-[200px] lg:mx-auto lg:mt-4 lg:block lg:h-full lg:rounded-lg lg:object-cover lg:object-center"
+          />
         </div>
       </div>
-
     </div>
-    
   );
 };
 
