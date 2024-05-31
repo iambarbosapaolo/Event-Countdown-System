@@ -44,13 +44,13 @@ const TourPackages = () => {
         backgroundImage: `url(${TPBG})`,
       }}
     >
-      <div className="flex flex-col items-center gap-8 mx-5 my-10  ">
-        <div className="text-left">
+      <div className="flex flex-col gap-8 mx-5 my-10  ">
+        <div className="text-center md:text-left md:items-left lg:text-left lg:items-left">
           <h3 className="font-bold text-[28px] leading-[70px] md:text-[30px] md:leading-[48.76px] lg:text-left lg:text-[40px] lg:leading-[70px] bg-gradient-to-r from-[#2F439C] to-[#ED276D] inline-block text-transparent bg-clip-text">
             Tour Packages
           </h3>
 
-          <p className="text-[16px] md:text-[22px] lg:text-[22px]">
+          <p className="text-[16px] md:text-[22px] lg:text-[22px] ">
             For bookings of tour packages, please contact Eon Travel and Tours
             through their mobile number{" "}
             <span className="text-blue-500">917 624 4023</span> or email
