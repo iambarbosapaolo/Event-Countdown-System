@@ -5,7 +5,7 @@ import {
     CardTitle,
 } from "@/components/ui/card"
 
-import BunnyPages from "@/images/Facilitators/BUNNY PAGES.png";
+// import BunnyPages from "@/images/Facilitators/BUNNY PAGES.png";
 import Glendo from "@/images/Facilitators/GLEENDO DASMARINAS.png";
 import Jordan from "@/images/Facilitators/JORDAN TOLEDO.png";
 
@@ -21,7 +21,7 @@ const Facilitators = () => {
                         </div>
                         <Card className="w-[375px] h-[543px] sm:w-[275px] sm:h-[488.89px] md:w-[318.28px] md:h-[460.88px] lg:w-full lg:h-[500px] xl:h-[543px] drop-shadow-[10px_10px_6px_rgba(0,0,0,0.08)] card-facilitator">
                             <CardContent className="p-4 pr-0">
-                                <img src={BunnyPages} alt="Bunny Pages" />
+                                {/* <img src={BunnyPages} alt="Bunny Pages" /> */}
                             </CardContent>
                             <CardHeader className="pt-0">
                                 <CardTitle className="font-bold text-[20px] leading-[24.38px] text-[#1A1A1A]">BUNNY PAGES</CardTitle>
@@ -33,7 +33,7 @@ const Facilitators = () => {
                         </Card>
 
                     </div>
-                    <div className="flex flex-col sm:w-full lg:w-[620px] xl:w-[775px] gap-6">
+                    {/* <div className="flex flex-col sm:w-full lg:w-[620px] xl:w-[775px] gap-6">
                         <div className="bg-gradient-to-r from-[#F79A62] to-[#FCB148] lg:rounded-[20px] p-1 h-[108px] sm:h-[89px] lg:h-[68px] xl:h-[89px] header-for-card-facilitator-right">
                             <div className="bg-white h-full w-full text-center lg:rounded-[18px] flex items-center justify-center">
                                 <h6 className="font-bold text-[20px] w-[230px] sm:w-[434px] leading-[24.38px] sm:text-[25px] sm:leading-[30.48px] lg:text-[20px] lg:leading-[24.38px] header-for-card-facilitator-text-right flex items-center lg:justify-center">BREAKOUT ROOM FACILITATORS</h6>
@@ -64,7 +64,7 @@ const Facilitators = () => {
                                 </CardContent>
                             </Card>
                         </div>
-                    </div>
+                    </div> */}
                 </div>
             </div>
         </div>
