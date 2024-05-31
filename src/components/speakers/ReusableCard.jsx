@@ -16,8 +16,8 @@ const ReusableCard = ({ img, field, name, info }) => {
                     <CardTitle className={`text-[#2F439C] font-bold text-[20px] leading-[24.38px] sm:text-[16px] sm:leading-[18px] md:text-[20px] md:leading-[24.38px] ${field === "DIGITAL TRANSFORMATION" || field === "PRODUCT INNOVATION" ? "breakout-set-a" : ""}`} >{field}</CardTitle>
                     <CardTitle className="font-bold text-[20px] leading-[24.38px] sm:text-[16px] sm:leading-[18px] md:text-[20px] md:leading-[24.38px] sm:!mt-0 card-name">{name}</CardTitle>
                 </CardHeader>
-                <CardContent className="text-[14px] leading-[17.07px] sm:text-[12px] sm:leading-[16px] md:text-[14px] text-[#494949] sm:pt-4 sm:pb-0 sm:px-4 xl:pb-6 xl:px-6 md:leading-[17.07px] card-desc">
-                    {info}
+                <CardContent className="text-[14px] leading-[17.07px] sm:text-[12px] sm:leading-[16px] md:text-[14px] text-[#494949] mx-12 p-0 sm:p-6 sm:pt-4 sm:pb-0 sm:mx-4 xl:pb-6 xl:mx-6 md:leading-[17.07px] card-desc">
+                    <ul className="!list-disc list-outside">{info}</ul>
                 </CardContent>
             </Card>
         </div>
