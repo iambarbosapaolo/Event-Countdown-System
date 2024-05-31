@@ -42,7 +42,7 @@ const HostedAndPowered = () => {
         </div>
       </div>
       <div
-        className="w-full h-full md:h-[250px] lg:h-[300px] xl:h-[350px] 2xl:mt-[-60px] xl:mt-[-40px] md:mt-[-40px] 
+        className="w-full h-full md:h-[250px] lg:h-[300px] xl:h-[350px] 2xl:h-[410px] 2xl:mt-[-60px] xl:mt-[-40px] md:mt-[-40px] 
       text-white text-center  2xl:text-[25px] xl:text-[20px] sm:text-[14px] leading-[34.86px] xl:py-0 min-[320px]:py-6 max-[600px]:py-6 sm:flex-row min-[320px]:text-center max-[600px]:text-center 
       min-[1024px]:text-center max-[1526px]:text-center 2xl:text-center
       min-[320px]:mt-[-50px]  " 
