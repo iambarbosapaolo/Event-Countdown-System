@@ -12,7 +12,7 @@ const EventJuly24 = () => {
             {/* lg:basis-7/12 */}
             <div className="text-center lg:text-left lg:basis-4/12">
                 <h4 className="font-bold text-[22px] lg:text-[40px]">
-                    PCCI VABC Chamber Golf Tournament
+                    33rd VABC Chamber Golf Tournament
                 </h4>
                 <h4 className="text-[18px] lg:text-[30px]">
                     Iloilo Golf and Country Club, Inc.
