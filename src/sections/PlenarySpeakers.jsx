@@ -1,5 +1,5 @@
 import Jose from "@/images/PlenarySpeakers/Jose Rene Almendras.png";
-import Karen from "@/images/PlenarySpeakers/Karen Batungbacal.png";
+import Karen from "@/images/PlenarySpeakers/Ms. Karen Batungbacal.png";
 import Marth from "@/images/PlenarySpeakers/Marth Sazon.png";
 import LogoBlue from "@/images/PlenarySpeakers/LOGO BLUE.png"
 
