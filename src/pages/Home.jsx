@@ -19,6 +19,8 @@ import GallerySection from "@/sections/GallerySection";
 import BroughtYouBySection from "@/sections/BroughtYouBySection";
 import DontMissOut from "@/sections/DontMissOut";
 import Footer from "@/sections/Footer";
+import OutstandingChamber from "../sections/OutstandingChamber";
+import HostedAndPowered from "../sections/HostedAndPowered";
 
 const Home = () => {
     const targetDate = "2024-07-25T00:00:00";
@@ -58,8 +60,9 @@ const Home = () => {
                 <EventJuly26 />
                 <EventJuly27 />
             </section>
-
             <BroughtYouBySection />
+            <HostedAndPowered />
+            <OutstandingChamber />
             <DontMissOut />
             <Footer />
         </div>

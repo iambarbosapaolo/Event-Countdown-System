@@ -1,4 +1,3 @@
-import { Button } from "@/components/ui/button";
 import TripleE from "@/images/Brough you by 1.png";
 
 const BroughtYouBySection = () => {
@@ -13,9 +12,7 @@ const BroughtYouBySection = () => {
         <div className="flex flex-row gap-16 items-center">
             <img height="751.52px" width="1032px" src={TripleE} alt="About us 2" />
         </div>
-        <div className="flex flex-row"> 
-            <Button className="bg-gradient-to-r from-[#BD2C7A] to-[#F78A62] h-[56px] w-[336px] lg:h-[56.45px] lg:w-[300px] rounded-full sm:px-8 font-bold text-white text-center text-[20px] leading-[24.38px] lg:text-[25px] lg:leading-[30.48px]" variant="outline">Visit our website</Button>
-        </div>
+       
     </div>
 </div>
   )

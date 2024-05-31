@@ -8,7 +8,7 @@ const Footer = () => {
   
   return (
     <div>
-      <div className="">
+      <div className="bg-white">
         <div className="flex lg:flex-row sm:flex-row  sm:h-[150px] sm:item-center md:flex-row min-[320px]:flex-col max-[600px]:flex-col min-[320px]:h-[472px] max-[600px]:h-[472px] lg:h-[248px] min-[320px]:flex-wrap max-[600px]:flex-wrap  h-auto justify-center items-center mx-auto">
           <img
             className="2xl:h-[auto] 2xl:w-[509.52px] 2xl:gap-32 min-[320px]:w-[290.52px] max-[600px]:w-[290.52px] min-[320px]:mt-8 max-[600px]:mt-8 2xl:mt-0 sm:mt-0 sm:w-[230px]
@@ -49,3 +49,11 @@ const Footer = () => {
 };
 
 export default Footer;
+
+
+//2xl:h- 2xl:h-
+//xl:h- xl:h-
+//md:h- md:h-
+//sm:h- sm:h-
+
+
