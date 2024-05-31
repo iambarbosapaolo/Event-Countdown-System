@@ -50,10 +50,13 @@ const TourPackages = () => {
             Tour Packages
           </h3>
 
-          <p className="text-[16px]">
+          <p className="text-[16px] md:text-[22px] lg:text-[22px]">
             For bookings of tour packages, please contact Eon Travel and Tours
-            through their mobile number 917 624 4023 or email address,
-            sales.travel@eongroup.com.ph.
+            through their mobile number{" "}
+            <span className="text-blue-500">917 624 4023</span> or email
+            address,
+            <span className="text-blue-500"> sales.travel@eongroup.com.ph</span>
+            .
           </p>
         </div>
         <div className="w-full md:flex md:gap-3 md:justify-between lg:justify-center lg:flex lg:flex-row md:mx-auto">
