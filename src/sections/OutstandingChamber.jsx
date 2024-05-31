@@ -6,7 +6,7 @@ const OutstandingChamber = () => {
     <div className="w-screen h-screen flex items-center justify-center p-5 bg-gray-200">
       <div class="rounded-[20px] overflow-hidden shadow-lg bg-white
       w-max m-5
-      2xl:h-[800px] xl:h-[550px] md:h-[730px] min-[320px]:h-[800px]" > 
+      2xl:h-[800px] xl:h-[550px] md:h-[850px] lg:h-[650px] min-[320px]:h-[920px] min-[375px]:h-[890px] min-[450px]:h-[750px] min-[500px]:h-[670px] min-[600px]:h-[550px]" > 
         <div class="px-6 py-4">
           <div class="font-bold text-xl mb-2 text-center 
             2xl:text-[45px]  2xl:mt-8 2xl:leading-normal 
@@ -23,7 +23,7 @@ const OutstandingChamber = () => {
         </div>
         <div class="px-6 pt-4 pb-2">
         <Button className="bg-gradient-to-r from-[#EE2B6C] via-[#F78A62] to-[#FCB148] 
-            min-[320px]:h-[46.45px] max-[600px]:h-[46.45px] min-[320px]:w-[300px] max-[600px]:w-[300px] mb-8
+            min-[320px]:h-[46.45px] max-[600px]:h-[46.45px] min-[320px]:w-full max-[600px]:w-[300px] mb-8
             rounded-full md:px-8 md:h-[46.45px] md:w-[300px] font-bold text-white text-center md:text-[20px]" variant="outline">Visit our website</Button>
         
         </div>

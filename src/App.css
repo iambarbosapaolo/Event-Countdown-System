@@ -9,6 +9,14 @@
     background-size: cover;
 }
 
+@media (min-width: 375px) {
+    .fireside-moderator {
+        width: calc(100% + 35px);
+        max-width: calc(100% + 35px);
+    }
+}
+
+
 @media (min-width: 1330px) {
     .fireside-chat-container {
         padding-left: 3rem !important;
