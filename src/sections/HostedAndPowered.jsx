@@ -37,7 +37,7 @@ const HostedAndPowered = () => {
        max-[600px]:h-[210px]"
       >
         <div className="lg:max-w-[1241px] lg:mb-0 min-[320px]:mb-2 max-[600px]:mb-2 2xl:mt-0 2xl:mb-8 sm:mt-0 font-semibold flex justify-center align-center flex-col">
-          <span className="mb-8">Hosted and Powered By</span>
+          <span className="sm:mb-8">Hosted and Powered By</span>
           <span className=" 2xl:text-[40px] xl:text-[40px] md:text-[25px] sm:text-[20px] font-bold leading-normal">Philippine Chamber of Commerce & Industry - Iloilo Chapter, Inc. (PCCI-Iloilo)</span>
 
         </div>
@@ -46,7 +46,7 @@ const HostedAndPowered = () => {
         className="w-full h-full md:h-[250px] lg:h-[300px] xl:h-[350px] 2xl:mt-[-60px] xl:mt-[-40px] md:mt-[-40px] 
       text-white text-center  2xl:text-[25px] xl:text-[20px] sm:text-[14px] leading-[34.86px] xl:py-0 min-[320px]:py-6 max-[600px]:py-6 sm:flex-row min-[320px]:text-center max-[600px]:text-center 
       min-[1024px]:text-center max-[1526px]:text-center 2xl:text-center
-      min-[320px]:mt-[-50px] max-[600px]:mt-[-50px] min-[320px]:h-[210px] max-[600px]:h-[210px]" 
+      min-[320px]:mt-[-50px] max-[600px]:mt-[-50px] max-[375px]:h-[200px] max-[400px]:h-[250px] max-[500px]:h-[290px] max-[550px]:h-[320px] max-[639px]:h-[400px] " 
       >
         <div className="mb-[60px] sm:mx-4 lg:mx-8 xl:mx-16 ">
             <Carousel

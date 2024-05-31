@@ -63,7 +63,8 @@ const Home = () => {
         <EventJuly26 />
         <EventJuly27 />
       </section>
-      <TourPackages />      <BroughtYouBySection />
+      <TourPackages />      
+      <BroughtYouBySection />
             <HostedAndPowered />
             <OutstandingChamber />
       <DontMissOut />
