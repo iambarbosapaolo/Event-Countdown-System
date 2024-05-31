@@ -54,7 +54,7 @@ const TourPackages = () => {
             For bookings of tour packages, please contact Eon Travel
             <span className="hidden lg:block"></span>
             and Tours through their mobile number
-            <span className="text-blue-500"> 917 624 4023</span>
+            <span className="text-blue-500"> 0917 624 4023</span>
             <span className="hidden lg:block"></span>
             or email address,
             <span className="text-blue-500"> sales.travel@eongroup.com.ph</span>

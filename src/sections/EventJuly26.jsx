@@ -22,17 +22,13 @@ const EventJuly26 = () => {
         <div className="gap-5">
           <br />
           <h4 className="font-bold text-[22px] lg:text-[40px]">
-            Iloilo Night Fellowship
+            Iloilo Night
           </h4>
           <h4 className="text-[18px] lg:text-[30px]">
             6:00pm
             <br />
             Iloilo Convention Center
-            <br />
-            <br />
-            featuring Paraw Regatta Festival- Sinamba sa Regatta and DJ
-            Afterparty
-            <br />
+            
           </h4>
         </div>
        

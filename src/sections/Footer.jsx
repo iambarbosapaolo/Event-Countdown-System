@@ -41,7 +41,7 @@ const Footer = () => {
       <div className="flex sm:mt-[12] xl:flex-row min-[320px]:flex-col max-[600px]:flex-col justify-between px-20 items-center w-full xl:h-[97px]  
       bg-gradient-to-r from-[#EE2B6C] via-[#ED276D] to-[#FCB148] text-white text-center  xl:text-[20px] sm:text-[14px] leading-[34.86px] xl:py-0 min-[320px]:py-6 max-[600px]:py-6 sm:flex-row min-[320px]:text-center max-[600px]:text-center 
       min-[1024px]:text-start max-[1526px]:text-start">
-        <div className="lg:max-w-[1241px] lg:mb-0 min-[320px]:mb-2 max-[600px]:mb-2">Powered by <a className="hover:text-[#2F439C] transition-all ease-in-out duration-300" target="_blank" rel="noopener noreferrer" href="https://www.eventbrite.com/e/33rd-visayas-area-business-conference-tickets-881212539427">GECO Philippines Inc.</a> and PCCI - Iloilo Chapter</div> 
+        <div className="lg:max-w-[1241px] lg:mb-0 min-[320px]:mb-2 max-[600px]:mb-2">Powered by <a className="hover:text-[#2F439C] transition-all ease-in-out duration-300" target="_blank" rel="noopener noreferrer" href="https://geco.asia/">GECO Philippines Inc.</a> and PCCI - Iloilo Chapter</div> 
         <div className="lg:max-w-[1241px]">Designed with ❤️ Mulave Studios </div>
       </div>
     </div>
