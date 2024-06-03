@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 const OutstandingChamber = () => {
     return (
         <div className="bg-[#E8E8E8]">
-            <div className="sm:container mx-2 sm:mx-0">
+            <div className="sm:container mx-2">
                 <div className="bg-white rounded-[20px] flex flex-col items-center p-4 sm:p-10 lg:p-16 gap-4 sm:gap-5 lg:gap-8">
                     <h3 className="text-[16px] w-[313px] sm:w-full sm:text-[25px] lg:text-[35px] lg:w-[779px] text-bold leading-normal font-bold text-center text-black ">2023 Most Outstanding Chamber in the Visayas and of the Philippines</h3>
                     <p className="text-[14px] text-black sm:text-[18px] lg:text-[30px] leading-normal text-justify">The Philippine Chamber of Commerce and Industry – Iloilo Chapter (PCCI Iloilo) is a key business organization dedicated to promoting economic growth and development in Iloilo. It runs over 10 programs aimed at highlighting and boosting business opportunities, providing market access, and offering capacity development for MSMEs and other Ilonggo businesses. PCCI Iloilo also holds key roles and memberships in governmental development councils, influencing policy-making on innovation, investments, public-private partnerships (PPP), trade, and more. In 2023, PCCI Iloilo was recognized as the Most Outstanding Chamber in both the Visayas and the Philippines, reflecting its significant impact and leadership in the local business community. PCCI Iloilo plays a significant role in fostering collaboration between the business sector and local government, aiming to create a conducive environment for investment and innovation in Iloilo City and Province.</p>
