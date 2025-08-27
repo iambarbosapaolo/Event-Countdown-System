@@ -31,7 +31,7 @@ const CountdownSection = ({ targetDate }) => {
     return (
         <>
             {Object.keys(timeLeft).length === 0 ? (
-                <span>Countdown Finished</span>
+                <span></span>
             ) : (
                 <div className='items-center w-full h-[216px] sm:h-[118px] lg:h-[227px] bg-gradient-to-r from-[#2F439C] via-[#A63883] to-[#ED276D] grid grid-cols-2 sm:grid sm:grid-cols-4 gap-4 text-white font-bold text-[40px] leading-[48.76px] lg:text-[90px] lg:leading-[100px] '>
                     <div className='flex flex-col items-center drop-shadow-lg'>
